@@ -133,7 +133,12 @@ h2.title em{font-style:italic}
 }
 .contents a{text-decoration:none;color:var(--graphite)}
 .contents a:hover{color:var(--ink)}
-.contents sup{color:var(--spruce);font-size:9.5px;letter-spacing:0;margin-left:2px}
+.contents sup{
+  color:var(--spruce);font-size:10px;letter-spacing:0;
+  margin-left:3px;
+  vertical-align:0.15em;  /* was the browser default (super), which lifts text ~0.4-0.5em — this keeps it close to the baseline instead of floating above the word */
+  line-height:1;
+}
 
 /* ---------- sections ---------- */
 section{padding:58px 0 0}
@@ -144,7 +149,7 @@ h3.sec{
 }
 h4.sub{
   font-family:var(--serif);font-weight:700;
-  font-size:20 px;text-transform:uppercase;letter-spacing:.16em;
+  font-size:20px;text-transform:uppercase;letter-spacing:.16em;
   color:var(--spruce);
   margin:34px 0 0;
 }
